@@ -14,7 +14,7 @@ A análise usa a rede **`drive`** (infraestrutura viária para veículos), extra
 
 ## Vídeo de Apresentação
 
-- **Loom:** _(inserir link após gravação)_
+- **Loom:** _[https://www.loom.com/share/e100c1eded1749629b6ff6e77e2bd751](https://www.loom.com/share/e100c1eded1749629b6ff6e77e2bd751)_
 
 ## Objetivos
 
@@ -73,8 +73,6 @@ O notebook é autocontido e gera as métricas, figuras e o `.graphml` em `output
 ├── notebook.ipynb        # Análise completa (drive) + seção GeoPandas/Folium
 ├── pyproject.toml        # Dependências (uv)
 ├── uv.lock
-├── docs/
-│   └── gephi_guide.md    # Passo a passo das visualizações no Gephi
 └── outputs/
     ├── figures/          # Figuras Python + capturas do Gephi
     ├── gephi/            # rede_urbana_itaja.graphml
